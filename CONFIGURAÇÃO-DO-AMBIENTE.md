@@ -11,7 +11,7 @@ O proposito deste documento é prover todo requisistos para executar a RevendaVe
 * MySqlClient 1.3.12
 * MongoEngine 0.13.0
 ## 4. Requisitos de Banco de dados
-* [MySQL](https://dev.mysql.com/downloads/installer/)5.17.9
+* [MySQL 5.17.9](https://dev.mysql.com/downloads/installer/)
 * [MongoDB 3.4.9](https://www.mongodb.com/download-center#community) 
 
 
