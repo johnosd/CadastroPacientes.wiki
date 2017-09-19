@@ -1,5 +1,5 @@
 ## 1. Overview
-O proposito deste documento é prover todo requisistos para executar a RevendaVeiculos Aplicação
+O proposito deste documento é prover todo requisistos para executar a aplicação RevendaVeiculos;
 
 
 ## 3. Referencias
