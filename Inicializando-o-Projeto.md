@@ -21,9 +21,9 @@
   * "db.comentarios.find()"
 
 ## Configuração da Aplicação
-###PyCharm
+### VirtualEnv
 
-1. Abra o projeto no Pychar
+1. Abra o projeto no Pycharm
 
 2. Crie uma VirtualEnv Acesse File > Settings > Projetct: RevendaVeiculos > ProejectEnterpreter > Create Virtual Env
 
@@ -32,8 +32,15 @@
   * Mysqlclient
   * MongoEngine
 
+### Fazer a migração do banco (Model first)
 
+1. Acessar o terminal dentro do Pycharm e executar o Migrations:(Certifique-se de que esteja no diretorio do arquivo manage.py do projeto)
+* "Python manage.py makemigrations"
+* "Python manage.py migrate"
 
+### Executar a aplicação
+1. Acessar o terminal dentro do Pycharm e executar:
+* "python manage.py runserver"
   
 
 
