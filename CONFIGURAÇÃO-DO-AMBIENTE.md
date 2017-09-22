@@ -3,7 +3,7 @@ O proposito deste documento é prover todo requisistos para executar a aplicaç�
 
 ## 2. Referencias
 * [https://docs.mongodb.com/tutorials/install-mongodb-on-windows/#overview](https://docs.mongodb.com/tutorials/install-mongodb-on-windows/#overview)
-* SOUZA, Thiago Hernandes, MongoDB - Uma Abordagem Prática, Rio de janeiro: Editora Ciência moderna ltda.,2016
+* **SOUZA**, Thiago Hernandes, MongoDB - Uma Abordagem Prática, Rio de janeiro: Editora Ciência moderna ltda.,2016
 
 ## 2. Ferramentas
 * [IDE PyCharm](https://www.jetbrains.com/pycharm/download/)
