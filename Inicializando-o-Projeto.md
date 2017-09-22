@@ -23,7 +23,14 @@
 ## Configuração da Aplicação
 ###PyCharm
 
-1. Abra o projeto no Pycharm
+1. Abra o projeto no Pychar
+
+2. Crie uma VirtualEnv Acesse File > Settings > Projetct: RevendaVeiculos > ProejectEnterpreter > Create Virtual Env
+
+3. Com a VirtualEnvCriada adicione os pacotes:
+  * Django 1.11.4
+  * Mysqlclient
+  * MongoEngine
 
 
 
