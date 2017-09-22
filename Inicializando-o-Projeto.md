@@ -10,6 +10,23 @@
 ### Mongodb
 1. Após ter baixado e descompactado o [MongoDB](https://www.mongodb.com/download-center#community) acesse a pasta diretorio "bin" onde encontram-se os arquivos realacionados à execução e gerenciamento do MongoDB.
 
-2. Inicialize as instâncias do MongoDB usando o comando: "mongod --dbpath C:\mongodb3.4.7\bin\data"
+2. Inicialize as instâncias do MongoDB usando o comando: "mongod --dbpath C:\mongodb3.4.7\bin\data".
+
+3. Abra um novo terminal no diretorio C:\mongodb3.4.7\bin e execute o comando: "mongo --port 27017".
+
+4. Para criar o banco "comentario" execute o comando: 
+  * "use comentarios"
+  * "var f1 = {id_carro:"1", title:"Teste", content:"Teste", last_update:"2017-09-22 21:29:16.327Z"}"
+  * "db.comentarios.insert(f1)"
+  * "db.comentarios.find()"
+
+## Configuração da Aplicação
+###PyCharm
+
+1. Abra o projeto no Pycharm
+
+
+
+  
 
 
