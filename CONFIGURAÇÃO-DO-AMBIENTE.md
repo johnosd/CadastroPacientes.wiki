@@ -7,6 +7,7 @@ O proposito deste documento é prover todo requisistos para executar a aplicaç�
 
 ## 2. Ferramentas
 * [IDE PyCharm](https://www.jetbrains.com/pycharm/download/)
+* [MySql WorkBench](https://www.mysql.com/products/workbench/)
 
 ## 4. Requisitos da Aplicação
 * Django 1.11.4
