@@ -25,7 +25,7 @@
 
 1. Abra o projeto no Pycharm
 
-2. Crie uma VirtualEnv Acesse File > Settings > Projetct: RevendaVeiculos > ProejectEnterpreter > Create Virtual Env
+2. Crie uma VirtualEnv Acesse File > Settings > Projetct: CadastroPacientes > ProejectEnterpreter > Create Virtual Env
 
 3. Com a VirtualEnvCriada adicione os pacotes:
   * Django 1.11.4
