@@ -1,5 +1,5 @@
 ## 1. Overview
-O proposito deste documento é prover todo requisistos para executar a aplicação RevendaVeiculos;
+O proposito deste documento é prover todo requisistos para executar a aplicação CadastroPacientes;
 
 ## 2. Referencias
 * [https://docs.mongodb.com/tutorials/install-mongodb-on-windows/#overview](https://docs.mongodb.com/tutorials/install-mongodb-on-windows/#overview)
