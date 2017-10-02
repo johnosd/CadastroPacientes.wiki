@@ -23,15 +23,11 @@ o	Windows 10 Pro 64 Bits
 
 
 ## Camada Web
-•	HTML
-•	Css materialize
+** - HTML**
+**- Css materialize**
 
 
 ## Modelo de dados
-![Modelo](C:\Users\Luiz\Desktop\modelo.png)
- 
+
 https://repository.genmymodel.com/luiz.aug.santos/Clinica
 
-
-## Arquitetura do projeto
-![Arquitetura](C:\Users\Luiz\Desktop\Arquitetura.png)
