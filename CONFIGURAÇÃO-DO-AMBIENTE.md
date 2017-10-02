@@ -2,12 +2,12 @@
 
 ## Infraestrutura
 * Plataforma
-o	Microsoft Azure
+** Microsoft Azure
 * Sistema Operacional
-o	Windows 10 Pro 64 Bits
-	Intel(R) Xeon(R) CPU E5-2673 v3 @2.40GHZ 2.40GHZ
-	3.5 GB Ram
-	125 GB Disco
+** Windows 10 Pro 64 Bits
+*** Intel(R) Xeon(R) CPU E5-2673 v3 @2.40GHZ 2.40GHZ
+*** 3.5 GB Ram
+*** 125 GB Disco
 
 
 ## Banco de Dados
