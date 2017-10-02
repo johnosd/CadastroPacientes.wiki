@@ -23,7 +23,7 @@ o	Windows 10 Pro 64 Bits
 
 
 ## Camada Web
-** - HTML**
+**- HTML**
 **- Css materialize**
 
 
